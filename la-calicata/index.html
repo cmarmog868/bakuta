@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>· Tapas & Restaurante — Corrales, Huelva</title>
+<meta name="description" content="La Calicata. Tapas & Restaurante en Corrales, Huelva. Pescados y mariscos frescos, tartar de atún rojo, arroces y sushi variado. Reservas: 959 87 82 97.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="ruler">
+  <div class="line"></div>
+  <div class="depth-tag">
+    <span class="depth-num mono" id="depth-num">0 m</span>
+    <span class="depth-label mono" id="depth-label">SUPERFICIE</span>
+  </div>
+</div>
+
+<div id="topbar-depth" class="mono">
+  <span id="depth-num-m">0 m</span>
+  <span id="depth-label-m">SUPERFICIE</span>
+</div>
+
+<header class="site-nav" id="siteNav">
+  <div class="brand-mark">LA CALICATA<span>.</span></div>
+  <nav class="links">
+    <a href="#concepto">Concepto</a>
+    <a href="#carta">La carta</a>
+    <a href="#ambiente">Ambiente</a>
+    <a href="#opiniones">Opiniones</a>
+    <a href="#reserva">Reserva</a>
+  </nav>
+  <a class="btn btn-outline" href="tel:+34959878297">959 87 82 97</a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileNav">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<nav class="mobile-nav" id="mobileNav" aria-hidden="true">
+  <a href="#concepto">Concepto</a>
+  <a href="#carta">La carta</a>
+  <a href="#ambiente">Ambiente</a>
+  <a href="#opiniones">Opiniones</a>
+  <a href="#reserva">Reserva</a>
+  <a class="btn btn-solid" href="tel:+34959878297" style="margin-top:18px;">Llamar · 959 87 82 97</a>
+</nav>
+<div class="mobile-nav-backdrop" id="mobileNavBackdrop"></div>
+
+<!-- HERO -->
+<section class="hero" id="inicio" style="padding-top:0;">
+  <div class="hero-grid">
+    <div>
+      <div class="eyebrow mono">CORRALES · HUELVA · COSTA ATLÁNTICA</div>
+      <h1>LA<br><em>Calicata</em></h1>
+      <div class="subtitle">Tapas &amp; Restaurante</div>
+      <p class="tagline">Cavamos hondo para dar con lo que de verdad merece la pena: pescado de lonja, marisco de la ría y una carta que se piensa por capas, no por moda.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-solid" href="tel:+34959878297">Reservar mesa</a>
+        <a class="btn btn-outline" href="#carta">Bajar a la carta ↓</a>
+      </div>
+      <div class="coords mono">
+        <div><b>Sondeo nº</b> 002 / Talleres</div>
+        <div><b>Profundidad</b> −42 m</div>
+        <div><b>Estrato base</b> Atlántico</div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <svg viewBox="0 0 420 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Corte estratigráfico ilustrado de una calicata">
+        <defs>
+          <linearGradient id="gTop" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#E3D6B8"/>
+            <stop offset="1" stop-color="#C9B98F"/>
+          </linearGradient>
+          <linearGradient id="gRust" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#8B3D26"/>
+            <stop offset="1" stop-color="#6E301C"/>
+          </linearGradient>
+          <linearGradient id="gClay" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#5F2A19"/>
+            <stop offset="1" stop-color="#3E1D12"/>
+          </linearGradient>
+          <linearGradient id="gTeal" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#2C6A61"/>
+            <stop offset="1" stop-color="#173E38"/>
+          </linearGradient>
+        </defs>
+
+        <path d="M0 30 L60 18 L130 34 L200 12 L270 30 L340 16 L420 28 L420 90 L0 90 Z" fill="url(#gTop)"/>
+        <rect x="0" y="90" width="420" height="90" fill="url(#gRust)"/>
+        <rect x="0" y="180" width="420" height="100" fill="url(#gClay)"/>
+        <rect x="0" y="280" width="420" height="90" fill="#4A2417"/>
+        <rect x="0" y="370" width="420" height="150" fill="url(#gTeal)"/>
+
+        <g opacity="0.5">
+          <circle cx="60" cy="130" r="3" fill="#C79A3F"/>
+          <circle cx="150" cy="150" r="2" fill="#C79A3F"/>
+          <circle cx="300" cy="120" r="3" fill="#C79A3F"/>
+          <circle cx="230" cy="210" r="2.5" fill="#E3D6B8"/>
+          <circle cx="90" cy="230" r="2" fill="#E3D6B8"/>
+          <circle cx="340" cy="240" r="3" fill="#E3D6B8"/>
+          <circle cx="120" cy="310" r="2" fill="#C79A3F"/>
+          <circle cx="260" cy="320" r="2.5" fill="#C79A3F"/>
+        </g>
+
+        <g opacity="0.55">
+          <path d="M40 420 q10 -12 20 0 t20 0" stroke="#EEE6D4" stroke-width="1.4" fill="none"/>
+          <path d="M120 460 q10 -12 20 0 t20 0" stroke="#EEE6D4" stroke-width="1.4" fill="none"/>
+          <path d="M240 440 q10 -12 20 0 t20 0" stroke="#EEE6D4" stroke-width="1.4" fill="none"/>
+          <path d="M320 400 q10 -12 20 0 t20 0" stroke="#EEE6D4" stroke-width="1.4" fill="none"/>
+          <path d="M180 490 q10 -12 20 0 t20 0" stroke="#EEE6D4" stroke-width="1.4" fill="none"/>
+        </g>
+
+        <g font-family="IBM Plex Mono, monospace" font-size="10" fill="#EEE6D4" opacity="0.85">
+          <line x1="405" y1="30" x2="415" y2="30" stroke="#EEE6D4" stroke-width="1"/>
+          <text x="0" y="14" fill="#8B3D26" font-weight="600">0 m</text>
+          <line x1="405" y1="130" x2="415" y2="130" stroke="#EEE6D4" stroke-width="1"/>
+          <text x="345" y="115">−4 m</text>
+          <line x1="405" y1="225" x2="415" y2="225" stroke="#EEE6D4" stroke-width="1"/>
+          <text x="345" y="210">−13 m</text>
+          <line x1="405" y1="320" x2="415" y2="320" stroke="#EEE6D4" stroke-width="1"/>
+          <text x="345" y="305">−22 m</text>
+          <line x1="405" y1="440" x2="415" y2="440" stroke="#EEE6D4" stroke-width="1"/>
+          <text x="335" y="425">−36 m · veta</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <div class="scroll-cue">
+    <span>Descender</span>
+    <span class="arrow"></span>
+  </div>
+</section>
+
+<!-- CONCEPTO -->
+<section id="concepto">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="section-num mono">01 / EL NOMBRE</span>
+      <h2>¿Por qué <em style="color:var(--rust); font-style:italic;">calicata</em>?</h2>
+    </div>
+    <div class="concept-columns">
+      <div class="reveal">
+        <p class="lede">Una calicata es la zanja que abren mineros y geólogos en la tierra <em>para estudiar sus capas y localizar la veta que de verdad interesa.</em> En una comarca marcada por siglos de minas y por un litoral que da de comer, nos pareció el gesto justo para definir cómo cocinamos.</p>
+        <p style="margin-top:22px; color:var(--text-muted); line-height:1.7;">No servimos de todo: cavamos entre lonjas, proveedores de la ría y recetas de siempre hasta llegar al estrato que merece salir a la mesa. Tradición como punto de partida, y algo de riesgo en cada elaboración.</p>
+      </div>
+      <ul class="concept-fact-list">
+        <li><b>DIRECCIÓN</b><div>Calle de los Talleres, 2 — 21120 Corrales, Huelva</div></li>
+        <li><b>PRODUCTO</b><div>Pescado y marisco fresco de la costa onubense, con guiños de cocina creativa</div></li>
+        <li><b>FORMATO</b><div>Platos para compartir, más cercano a la alta cocina que a un bar de tapas al uso</div></li>
+        <li><b>PRECIO MEDIO</b><div>20–30 € por persona — la materia prima se paga, y se nota en el plato</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CARTA -->
+<section id="carta">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="section-num mono">02 / LA CARTA</span>
+      <h2>Estratos de la carta</h2>
+      <p>De la superficie al fondo marino: cada nivel de la carta responde a una profundidad distinta de sabor. Bajad con hambre.</p>
+    </div>
+
+    <div class="strata reveal">
+      <div class="stratum" data-tone="surface">
+        <div class="stratum-tag">
+          <div>
+            <div class="depth-range mono">0 – 4 m</div>
+            <h3>Superficie</h3>
+          </div>
+          <span class="mono" style="font-size:11px; color:var(--text-dim);">Para picar</span>
+        </div>
+        <div class="stratum-body">
+          <div class="dish"><div><span class="name">Coquinas de la ría</span><span class="note">Salteadas al momento, con su jugo</span></div><span class="mark">••</span></div>
+          <div class="dish"><div><span class="name">Jamón y encurtidos de la casa</span><span class="note">Selección para empezar despacio</span></div><span class="mark">•</span></div>
+          <div class="dish"><div><span class="name">Huevos rotos con choco</span><span class="note">Guiño local, textura crujiente</span></div><span class="mark">••</span></div>
+          <div class="dish"><div><span class="name">Croquetas del día</span><span class="note">Receta que cambia según la lonja</span></div><span class="mark">•</span></div>
+        </div>
+      </div>
+
+      <div class="stratum" data-tone="sand">
+        <div class="stratum-tag">
+          <div>
+            <div class="depth-range mono">−4 – 13 m</div>
+            <h3>Del mar</h3>
+          </div>
+          <span class="mono" style="font-size:11px; color:var(--text-dim);">Pescados y mariscos</span>
+        </div>
+        <div class="stratum-body">
+          <div class="dish"><div><span class="name">Tartar de atún rojo</span><span class="note">El plato que todo el mundo pide dos veces</span></div><span class="mark">•••</span></div>
+          <div class="dish"><div><span class="name">Pescado fresco de lonja</span><span class="note">Según lo que traiga el barco esa mañana</span></div><span class="mark">•••</span></div>
+          <div class="dish"><div><span class="name">Gambas de la costa</span><span class="note">A la plancha, sin artificios</span></div><span class="mark">••</span></div>
+          <div class="dish"><div><span class="name">Rape en su punto</span><span class="note">Con guarnición de temporada</span></div><span class="mark">••</span></div>
+        </div>
+      </div>
+
+      <div class="stratum" data-tone="clay">
+        <div class="stratum-tag">
+          <div>
+            <div class="depth-range mono">−13 – 22 m</div>
+            <h3>Guisos y arroces</h3>
+          </div>
+          <span class="mono" style="font-size:11px; color:var(--text-dim);">Cocina de fondo</span>
+        </div>
+        <div class="stratum-body">
+          <div class="dish"><div><span class="name">Arroz del día</span><span class="note">Marinero o de campo, según jornada</span></div><span class="mark">•••</span></div>
+          <div class="dish"><div><span class="name">Guiso de pescado de la casa</span><span class="note">Receta de cuchara, sabor de siempre</span></div><span class="mark">••</span></div>
+          <div class="dish"><div><span class="name">Carrilleras al vino</span><span class="note">Cocción lenta, textura mantecosa</span></div><span class="mark">••</span></div>
+        </div>
+      </div>
+
+      <div class="stratum" data-tone="vein">
+        <div class="stratum-tag">
+          <div>
+            <div class="depth-range mono">−22 – 30 m</div>
+            <h3>La veta</h3>
+          </div>
+          <span class="mono" style="font-size:11px; color:var(--text-dim);">Sushi variado</span>
+        </div>
+        <div class="stratum-body">
+          <div class="dish"><div><span class="name">Selección de nigiris y makis</span><span class="note">El hallazgo inesperado de la carta</span></div><span class="mark">•••</span></div>
+          <div class="dish"><div><span class="name">Tartar de atún estilo asiático</span><span class="note">Versión con toques orientales</span></div><span class="mark">••</span></div>
+        </div>
+      </div>
+
+      <div class="stratum" data-tone="seam">
+        <div class="stratum-tag">
+          <div>
+            <div class="depth-range mono">−36 m</div>
+            <h3>El filón dulce</h3>
+          </div>
+          <span class="mono" style="font-size:11px; color:var(--text-dim);">Postres</span>
+        </div>
+        <div class="stratum-body">
+          <div class="dish"><div><span class="name">Tarta de queso de la casa</span><span class="note">La más pedida, textura cremosa</span></div><span class="mark">••</span></div>
+          <div class="dish"><div><span class="name">Pastel de dulce de leche</span><span class="note">El que deja con ganas de repetir</span></div><span class="mark">•••</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="price-note reveal">Carta orientativa: los platos cambian según lonja y temporada. Precio medio de 20 a 30 € por persona. Consultad alérgenos con el equipo de sala.</p>
+  </div>
+</section>
+
+<!-- AMBIENTE -->
+<section id="ambiente">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="section-num mono">03 / EL LUGAR</span>
+      <h2>Terreno y ambiente</h2>
+      <p>A la entrada de Corrales, con espacio interior y una terraza que se llena de verde en cuanto sale el sol.</p>
+    </div>
+    <div class="amb-grid reveal">
+      <div class="amb-card">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 20h18M5 20V9l7-5 7 5v11M9 20v-6h6v6"/></svg>
+        <h4>Interior y terraza</h4>
+        <p>Decoración moderna y cuidada dentro; fuera, una terraza envuelta en vegetación, ideal en los días de sol de Huelva.</p>
+      </div>
+      <div class="amb-card">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M9 12a3 3 0 106 0 3 3 0 00-6 0z"/></svg>
+        <h4>Accesibilidad</h4>
+        <p>Entrada y aseos adaptados para personas con movilidad reducida. Todo el espacio es accesible con silla de ruedas.</p>
+      </div>
+      <div class="amb-card">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 13l2-8h14l2 8M5 13h14v6H5z"/><circle cx="8" cy="19" r="1"/><circle cx="16" cy="19" r="1"/></svg>
+        <h4>Aparcamiento gratuito</h4>
+        <p>Zona amplia de aparcamiento sin coste, muy útil para quienes llegan desde Huelva capital o desde la costa.</p>
+      </div>
+      <div class="amb-card">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3v18M5 8h14M7 12h10M9 16h6"/></svg>
+        <h4>Para ir en familia</h4>
+        <p>Un parque infantil muy cerca convierte la comida en un plan tranquilo también con los más pequeños de la casa.</p>
+      </div>
+      <div class="amb-card">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zM2 12h20M12 2c2.5 2.7 4 6.2 4 10s-1.5 7.3-4 10c-2.5-2.7-4-6.2-4-10s1.5-7.3 4-10z"/></svg>
+        <h4>Cerca de los campos de golf</h4>
+        <p>A pocos minutos de La Dehesa y La Monacilla — parada casi obligada después de una jornada de golf.</p>
+      </div>
+      <div class="amb-card">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 4h16v12H4z"/><path d="M8 20h8M9 16v4M15 16v4"/></svg>
+        <h4>Para llevar</h4>
+        <p>Servicio de comida para llevar, por si el hallazgo del día lo queréis disfrutar en casa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OPINIONES -->
+<section id="opiniones">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="section-num mono">04 / QUIENES YA CAVARON</span>
+      <h2>Lo que cuentan quienes vuelven</h2>
+    </div>
+    <div class="rating-row reveal">
+      <div class="rating-big">4.6</div>
+      <div class="rating-meta">Valoración media entre las principales guías de restaurantes, con reseñas que también le dan la puntuación máxima en redes sociales.</div>
+    </div>
+    <div class="quotes reveal">
+      <div class="quote-card">
+        <p>“Un sitio de los que se recomiendan sin dudar: producto de calidad y ambiente de los que se sienten como en familia.”</p>
+        <span>Reseña de cliente habitual</span>
+      </div>
+      <div class="quote-card">
+        <p>“El servicio en sala destaca casi tanto como la cocina: atentos, cercanos y con buen ojo para aconsejar qué pedir.”</p>
+        <span>Reseña de visitante</span>
+      </div>
+      <div class="quote-card">
+        <p>“El sushi es la sorpresa que nadie espera encontrar en un sitio así, y el postre de dulce de leche se queda en la memoria.”</p>
+        <span>Reseña de comensal</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESERVA -->
+<section id="reserva">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="section-num mono">05 / FIN DEL SONDEO</span>
+      <h2>Reservad vuestra mesa</h2>
+      <p>Aforo limitado, sobre todo las noches de fin de semana. Una llamada basta.</p>
+    </div>
+    <div class="reserva-grid reveal">
+      <div class="info-block">
+        <div class="info-row">
+          <b>Horario</b>
+          <div>Almuerzos, todos los días<br><span class="muted">13:30 – 16:00 h</span><br><br>Cenas, viernes y sábado<br><span class="muted">21:00 – 23:30 h</span></div>
+        </div>
+        <div class="info-row">
+          <b>Dirección</b>
+          <div>Calle de los Talleres, 2<br><span class="muted">21120 Corrales, Huelva</span></div>
+        </div>
+        <div class="info-row">
+          <b>Teléfono</b>
+          <div><a href="tel:+34959878297" style="text-decoration:none; border-bottom:1px solid var(--gold);">959 87 82 97</a></div>
+        </div>
+        <div class="reserve-cta">
+          <a class="btn btn-solid" href="tel:+34959878297">Llamar ahora</a>
+          <a class="btn btn-outline" href="https://wa.me/34959878297" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        </div>
+      </div>
+      <div class="map-wrap">
+        <iframe title="Ubicación de La Calicata en Corrales, Huelva" loading="lazy" src="https://www.google.com/maps?q=Calle+de+los+Talleres+2,+21120+Corrales,+Huelva,+Espa%C3%B1a&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="end-mark mono">FIN DEL SONDEO · —42 m</div>
+  <div class="brand-mark" style="font-size:15px;">LA CALICATA<span>.</span> Tapas &amp; Restaurante</div>
+  <div class="fright">Corrales, Huelva</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
